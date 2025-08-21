@@ -1,0 +1,174 @@
+/*
+seletor universal de todas as tags = "*"
+Reset CSS - reinicia todas as propriedades dos elementos/tags
+*/
+
+* {
+    margin: 0;
+    /* zera o espaçamento interno de todas as caixas */
+    padding: 0;
+    /* zera o espaçamento externo de todas as caixas */
+    box-sizing: border-box;
+    /* wildth é contado direto da borda da caixa */
+}
+
+.layout-grid {
+    width: 100%;
+    /* largura da caixa div */
+    max-width: 1000px;
+    /* limita a largura da caixa */
+    margin: 0 auto;
+    /* topo e baixo 0 - laterais automática*/
+    background-color: rgb(45, 45, 45);
+    border: 3px dashad purple;
+}
+
+.header-flex {
+    display: flex;
+    /* elementos ficam em linha com o flex */
+    justify-content: space-between;
+    /* alinha os elementos de acordo com a linha */
+    align-items: center;
+    /* alinha os elementos em coluna - contrário do justify content */
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+
+header {
+    background-color: #282828;
+}
+
+
+
+h1 {
+    color: rgb(196, 196, 196);
+    font-weight: 100;
+    font-family: 'Courier';
+    transition: color 0.5s;
+    cursor: pointer;
+
+
+    span {
+        text-transform: uppercase;
+        font-weight: bold;
+        font-style: italic;
+    }
+}
+
+nav {
+    display: flex;
+    color: #e2e2e2;
+    display: flex;
+    width: 200px;
+    height: 50px;
+    justify-content: space-evenly;
+    align-items: center;
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 100;
+
+}
+
+a {
+
+    color: #e2e2e2;
+    /* cor da fonte */
+    display: flex;
+    /* cor de fundo de caixa do link */
+    width: 200px;
+    /* largura da fonte */
+    justify-content: space-evenly;
+    /* alinha o conteúdo */
+    align-items: end;
+    /* alinha o conteúdo - sentido contrario do "justify content"*/
+    text-decoration: none;
+    /* tira a decoração do texto */
+    font-family: Verdana;
+    /* fonte das letras */
+    background-color: transparent;
+    font-weight: 100;
+    /* grossura da fonte */
+    transition: background-color 0.5s;
+    /**/
+}
+
+a:hover {
+    background-color: grey;
+    /* pseudo-classe hover estado específico (ao passar do mouse) */
+    background-color: grey;
+    /* cor de fundo da caixa do link ao passar do mouse */
+}
+
+h1:hover {
+    color: hsl(0, 0%, 100%);
+}
+
+/***********************   Main   ***********************/
+main {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #e2e2e2;
+}
+
+.main-flex {
+    /* height: 500px;   */
+    display: flex;
+    background-color: rgb(207, 207, 207);
+    flex-direction: row;  /*Eixo*/
+    justify-content: flex-start; /*Alinha no eixo que está*/
+    align-items: flex-start; /*Alinha no eixo contrario*/
+    flex-wrap: wrap;
+    gap: 20px;
+}
+/* coluna da esquerda */
+main aside.acoes-laterais{
+    width: 17.80%;
+    height: 670px;
+    background-color:aquamarine
+}
+main aside.acoes-laterais div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 100%;
+    overflow-y: hidden;
+    /* height: 670px; */
+    background-color: aquamarine;
+}
+
+/* coluna da direita */
+main section.cores-harmonia{
+    width: 80%;
+    background-color:white;
+}
+
+main section.cores-harmonia #img-lapis{
+    width: 100%;
+}
+
+main section.cores-harmonia h2,
+main section.cores-harmonia p {
+    margin-top: 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+main section.cores-harmonia p:last-of-type{ /*ultimo paragrafo do sistema*/
+    margin-bottom: 50px;
+}
+
+
+
+footer{
+    height: 50px;
+    display: flex;
+    align-items: center;
+    background-color: #727272;
+    color: #e2e2e2;
+}
+
+/***********************   Footer   ***********************/
